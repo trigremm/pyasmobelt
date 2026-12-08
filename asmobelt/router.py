@@ -30,6 +30,7 @@ COMMANDS = {
     "docker-system-prune": _lazy("docker", "system_prune_main"),
     "format": _lazy("format"),
     "git-branch-all": _lazy("git_branch_all"),
+    "git-branch-off": _lazy("git_branch_all", "off_main"),
     "git-cleanup": _lazy("git_cleanup"),
     "git-cleanup-all": _lazy("git_cleanup_all"),
     "git-pull-all": _lazy("git_pull_all"),
@@ -40,6 +41,7 @@ COMMANDS = {
 ALIASES = {
     "gpa": "git-pull-all",
     "gba": "git-branch-all",
+    "gbo": "git-branch-off",
     "gca": "git-cleanup-all",
 }
 
@@ -65,6 +67,7 @@ Commands:
   concat-py-files        Concatenate file contents into single output
   format                 Format Python code using ruff
   git-branch-all         Show current branch of every .git repo under a directory  (alias: GBA)
+  git-branch-off         Show only repos not on master/main/dev/prod, with their branch  (alias: GBO)
   git-cleanup            Delete local branches merged into master/main/dev (dry-run by default)
   git-cleanup-all        Run git-cleanup across every .git repo under a directory  (alias: GCA)
   git-pull-all           Run git pull in every .git repo under a directory  (alias: GPA)

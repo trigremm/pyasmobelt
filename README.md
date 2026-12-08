@@ -141,6 +141,15 @@ Options:
 - `-d, --dir`: root directory to scan (default: current dir)
 - `--exclude`: extra directory name to skip (repeatable)
 
+#### git-branch-off (alias: `GBO`)
+
+Same scan as `git-branch-all`, but print only the repos that are **not** on master/main/dev/prod, with their actual branch. Detached HEADs are listed too.
+
+Options:
+- `-d, --dir`: root directory to scan (default: current dir)
+- `--exclude`: extra directory name to skip (repeatable)
+- `--base`: extra branch to treat as a base one (repeatable; master/main/dev/prod always are)
+
 #### git-cleanup
 
 Delete local branches already merged into master/main/dev in one repo. Dry-run unless `--confirm` is given.
