@@ -33,6 +33,7 @@ asmobelt <command> [options]
 **Git commands** (aliases are case-insensitive):
 - `git-pull-all` (alias `gpa`) - Find every `.git` repo under a path and run `git pull`
 - `git-branch-all` (alias `gba`) - Find every `.git` repo under a path and show its current branch
+- `git-branch-off` (alias `gbo`) - Same scan, but show only repos not on master/main/dev/prod, with their actual branch
 - `git-cleanup` - Delete local branches merged into master/main/dev (dry-run by default)
 - `git-cleanup-all` (alias `gca`) - Run `git-cleanup` for every `.git` repo under a path
 
